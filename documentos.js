@@ -6,7 +6,7 @@ window.DOCUMENTOS = [
   {
     empresa: "Actisense",
     titulo: "Por que o isolamento é importante em redes NMEA",
-    resumo: "Laços de terra, diferenças de potencial de terra e como conectar equipamentos NMEA 0183 e NMEA 2000 a um computador com USG-2, OPTO-4 e NGX-1.",
+    resumo: "Loops de terra, diferenças de potencial de terra e como conectar equipamentos NMEA 0183 e NMEA 2000 a um computador com USG-2, OPTO-4 e NGX-1.",
     data: "2026-12-01",
     caminho: "isolamento-em-redes-nmea/",
     imagem: "isolamento-em-redes-nmea/miniatura.jpg",
