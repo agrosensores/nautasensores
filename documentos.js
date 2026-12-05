@@ -5,6 +5,15 @@
 window.DOCUMENTOS = [
   {
     empresa: "Actisense",
+    titulo: "3 fundamentos para uma rede NMEA 2000 sem falhas",
+    resumo: "Classes de cabo e conectores, limite de 50 nós e 252 endereços, terminação de 120 ohms e como testar a rede antes de energizar.",
+    data: "2026-12-05",
+    caminho: "fundamentos-rede-nmea-2000/",
+    imagem: "fundamentos-rede-nmea-2000/miniatura.jpg",
+    original: "https://actisense.com/news/3-fundamentals-of-designing-an-nmea-2000-network/"
+  },
+  {
+    empresa: "Actisense",
     titulo: "Por que o isolamento é importante em redes NMEA",
     resumo: "Loops de terra, diferenças de potencial de terra e como conectar equipamentos NMEA 0183 e NMEA 2000 a um computador com USG-2, OPTO-4 e NGX-1.",
     data: "2026-12-01",
